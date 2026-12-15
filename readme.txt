@@ -2,9 +2,9 @@
 Contributors: fifthavesupport
 Tags: rss, importer, feeds, syndication, news
 Requires at least: 6.0
-Tested up to: 6.10
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.75
+Stable tag: 1.0.76
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -170,6 +170,9 @@ Yes. Feeds tab → "+ Add Feed" → paste the RSS URL. Form auto-saves about 800
 8. Light mode and dark mode both supported. Color mode follows your WordPress admin preference.
 
 == Changelog ==
+
+= 1.0.76 =
+* Compatibility — tested against WordPress 7.2 ("Vince", released December 8, 2026). Bumps the `Tested up to:` header from 6.10 to 7.2 to clear the WP.org directory's "hasn't been tested with the latest 3 major releases of WordPress" warning banner. No functional code changes — plugin uses no APIs newer than its stated floors (`Requires at least: 6.0`, `Requires PHP: 7.4`), so it runs identically on 7.x.
 
 = 1.0.75 =
 * Compatibility — tested against WordPress 6.10. No behavior changes; this bump exists so the "has not been tested with your version" warning doesn't appear on 6.10 installs. `Requires at least` stays at 6.0 and `Requires PHP` stays at 7.4 — the plugin uses no APIs newer than those floors and lowering them would lock out installs for no benefit.
